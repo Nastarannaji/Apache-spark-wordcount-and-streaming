@@ -1,2 +1,1 @@
-# Apache-spark-wordcount-and-streaming
-# Apache-spark-wordcount-and-streaming
+# apache-spark-wordcount-and-streaming
